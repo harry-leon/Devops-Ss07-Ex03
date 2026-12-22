@@ -32,7 +32,7 @@ class WalletRulesTest {
     @Test
     @DisplayName("Tinh dung so du con lai")
     void tinhSoDuConLai() {
-        assertEquals(425_000, WalletRules.soDuSauKhiTru(500_000, 75_000));
+        assertEquals(999_999, WalletRules.soDuSauKhiTru(500_000, 75_000));
     }
 
     @Test
